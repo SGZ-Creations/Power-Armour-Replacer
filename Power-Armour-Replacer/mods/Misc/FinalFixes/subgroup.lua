@@ -116,6 +116,13 @@ if mods["space-exploration"] then
 	Armour["se-thruster-suit-4"].order = "CD"
 end
 
+if mods["ziptorio"]then
+	Item["ziptorio-trolley"].order = "Za"
+	Item["ziptorio-trolley"].subgroup = "PAR_compatibility"
+	Item["ziptorio-trolley-mk2"].order = "Zb"
+	Item["ziptorio-trolley-mk2"].subgroup = "PAR_compatibility"
+end
+
 if mods["pypostprocessing"] then
 	Recipe["light-armor"].subgroup = "Par_Light_Heavy"
 	Recipe["heavy-armor"].subgroup = "Par_Light_Heavy"

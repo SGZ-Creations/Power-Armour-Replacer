@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.6.18
+Date: 04.12.26
+  Features:
+    - [Ziptorio] Moved Equipment over to correct tab.
+  Changes:
+    - K2 prerequisites item moved from mk5 to mk6.
+---------------------------------------------------------------------------------------------------
 Version: 0.6.17
 Date: 04.12.26
   Bugfixes:
