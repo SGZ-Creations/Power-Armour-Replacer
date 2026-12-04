@@ -4,7 +4,9 @@ Date: 04.12.26
   Features:
     - [Ziptorio] Moved Equipment over to correct tab.
   Changes:
-    - K2 prerequisites item moved from mk5 to mk6.
+    - [PA&R] Plastic bars to armour mk5
+    - [K2] Moved items prerequisites from mk5 to mk6.
+    - [K2] Removed AI Cores from MK5 Recipes. & replaced with Automation cores so now it will be 5 tiers of each.
 ---------------------------------------------------------------------------------------------------
 Version: 0.6.17
 Date: 04.12.26

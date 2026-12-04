@@ -239,11 +239,9 @@ PAR.ingredient_prereq(RECIPES["par-shield-mk5"], {
     {
         dependencies = {"Krastorio2"},
         replacements = {
-            {"kr-lithium-sulfur-battery", 125},
-            {"kr-imersium-beam", 125},
+            {"kr-automation-core", 125},
             {"kr-rare-metals", 125},
             {"kr-silicon", 125},
-            {"kr-ai-core", 125},
             {"kr-glass", 125},
         }
     },

@@ -391,10 +391,8 @@ PAR.ingredient_prereq(RECIPES["par-armour-mk5"], {
         dependencies = {"Krastorio2"},
         replacements = {
             ["steel-plate"] = {"kr-rare-metals", 150},
-            {"kr-energy-control-unit", 150},
-			{"kr-imersium-beam", 150},
+            {"kr-automation-core", 150},
             {"kr-rare-metals", 150},
-            {"kr-ai-core", 150},
             {"kr-silicon", 150},
             {"kr-glass", 150},
         }

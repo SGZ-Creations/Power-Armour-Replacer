@@ -75,6 +75,7 @@ local recipes = {
         ingredients = {
             {type="item", name="par-armour-mk4", amount=1},
             {type="item", name="battery", amount=150},
+            {type="item", name="plastic-bar", amount=150},
             {type="item", name="advanced-circuit", amount=150},
             {type="item", name="armour-control-unit", amount=150},
             {type="item", name="electric-engine-unit", amount=150},
@@ -249,6 +250,7 @@ if mods["space-age"] then
                 {type="item", name="electric-engine-unit", amount=150},
                 {type="item", name="armour-control-unit", amount=150},
                 {type="item", name="processing-unit", amount=150},
+                {type="item", name="plastic-bar", amount=150},
                 {type="item", name="battery", amount=150},
                 {type="item", name="carbon", amount=150},
             },

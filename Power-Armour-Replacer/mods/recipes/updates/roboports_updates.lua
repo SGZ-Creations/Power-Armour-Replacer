@@ -219,11 +219,9 @@ PAR.ingredient_prereq(RECIPES["par-roboport-mk5"], {
     {
         dependencies = {"Krastorio2"},
         replacements = {
-            ["steel-plate"] = {"kr-imersium-beam", 125},
-            {"kr-lithium-sulfur-battery", 125},
+            {"kr-automation-core", 125},
             {"kr-rare-metals", 125},
             {"kr-silicon", 125},
-            {"kr-ai-core", 125},
         }
     },
 })

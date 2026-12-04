@@ -1,7 +1,33 @@
 local icon_utils = require("structures.icon-utils")
 data.raw["player-damaged-achievement"]["golem"].order = "Daa[damage]-a[undying]"
+
+if mods["quality"] and mods["PARs-SpaceAge-Extension"] then
+    data.raw["equip-armor-achievement"]["look-at-my-shiny-rare-armor"].localised_description = "achievement-description.Equip rare or better quality Power Armour MK5 or Mech Armour MK2" 
+    data.raw["equip-armor-achievement"]["look-at-my-shiny-rare-armor"].armor = "par-armour-mk5"
+    data.raw["equip-armor-achievement"]["look-at-my-shiny-rare-armor"].alternative_armor = "par-mech-armour-mk2"
+
+    data.raw["equip-armor-achievement"]["place-equipment-achievement"].armor = "par-mech-armour-mk5"
+else
+    data.raw["equip-armor-achievement"]["look-at-my-shiny-rare-armor"].hidden = true
+    data.raw["equip-armor-achievement"]["place-equipment-achievement"].hidden = true
+end
+
 data:extend({
     --Armor
+    {
+        type = "dont-research-before-researching-achievement",
+        name = "OverPrepare",
+        order = "Aab[StayBehind]",
+        dont_research = {
+            "metallurgic-science-pack",
+            "electromagnetic-science-pack",
+            "agricultural-science-pack",
+        },
+        item_product = "par-armour-mk5",
+        amount = 1,
+        icon = "__space-age__/graphics/achievement/rush-to-space.png",
+        icon_size = 128
+    },
     {
         type = "produce-achievement",
         name = "i-have-friends",

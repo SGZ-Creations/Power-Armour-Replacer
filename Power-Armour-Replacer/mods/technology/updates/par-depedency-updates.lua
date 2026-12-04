@@ -113,53 +113,37 @@ PAR.technology_dependancy
 	},
 
 	["Krastorio2"] = {
-		["par-armour-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-battery-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-solar-panel-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-laser-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-shock-defense-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-roboport-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-shield-tech-5"] = {
-			"kr-ai-core",
-		},
-		["par-fission-reactor-tech-5"] = {
-			"kr-ai-core",
-		},
 		["par-armour-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-battery-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-solar-panel-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-laser-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-shock-defense-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-roboport-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-shield-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-fission-reactor-tech-6"] = {
 			"kr-energy-control-unit",
+			"kr-ai-core",
 		},
 		["par-armour-tech-7"] = {
 			"kr-singularity-tech-card",

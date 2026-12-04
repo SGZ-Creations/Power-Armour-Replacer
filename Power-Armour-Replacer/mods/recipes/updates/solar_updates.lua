@@ -242,10 +242,10 @@ PAR.ingredient_prereq(RECIPES["par-solar-panel-mk5"], {
     {
         dependencies = {"Krastorio2"},
         replacements = {
+            {"kr-automation-core", 125},
             {"kr-imersium-beam", 125},
             {"kr-rare-metals", 125},
             {"kr-silicon", 125},
-            {"kr-ai-core", 125},
             {"kr-glass", 125},
         }
     },
