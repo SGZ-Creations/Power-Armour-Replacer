@@ -153,5 +153,12 @@ if mods["pypostprocessing"] then
 		Armour["pamk3-lvest"].subgroup = "Par_Light_Heavy"
 		Armour["pamk3-hvest"].subgroup = "Par_Light_Heavy"
 	end
+
+	if mods["ziptorio"]then
+		Item["ziptorio-trolley"].order = "Za"
+		Item["ziptorio-trolley"].subgroup = "PAR_compatibility"
+		Item["ziptorio-trolley-mk2"].order = "Zb"
+		Item["ziptorio-trolley-mk2"].subgroup = "PAR_compatibility"
+	end
 end
 
