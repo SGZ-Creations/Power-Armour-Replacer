@@ -1,9 +1,14 @@
 local Recipe = data.raw.recipe
 
-Recipe["light-armor"].ingredients = {
-    {type="item", name="iron-plate", amount= 25},
-    {type="item", name="copper-plate", amount= 25},
-}
+    Recipe["light-armor"].ingredients = {
+        {type="item", name="iron-plate", amount= 35},
+        {type="item", name="copper-plate", amount= 35},
+    }
+    Recipe["heavy-armor"].ingredients = {
+		{type="item", name="light-armor", amount= 1},
+        {type="item", name="steel-plate", amount= 35},
+        {type="item", name="copper-plate", amount= 35},
+	}
 
 if mods["Power Armor MK3"] then
     Recipe["pamk3-lvest"].ingredients = {

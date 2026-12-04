@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.6.17
+Date: 04.12.26
+  Bugfixes:
+    - [Base][PA&R] Progression not being correct without Power Armour MK3 mod.
+  Changes:
+    - [Py][PA&R] Some recipe values (WIP)
+---------------------------------------------------------------------------------------------------
 Version: 0.6.16
 Date: 12.11.26
   Bugfixes:

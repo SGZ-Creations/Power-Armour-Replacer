@@ -153,9 +153,10 @@ PAR.ingredient_prereq(RECIPES["par-armour-mk2"], {
         dependencies = {"pyrawores",},
         replacements = {
             ["copper-plate"] = {"chromium", 50},
+            --["iron-plate"] = {""},
             ["steel-plate"] = {"aluminium-plate", 50},
             ["small-parts-01"] = {"small-parts-01", 50},
-            ["electronic-circuit"] = {"graphite", 50},
+            {"graphite", 50},
         }
     },
     --K2
@@ -167,11 +168,6 @@ PAR.ingredient_prereq(RECIPES["par-armour-mk2"], {
             ["steel-plate"] = {"kr-steel-beam", 50},
             ["iron-plate"] = {"kr-iron-beam", 50},
             {"kr-glass", 50},
-        }
-    },
-    {
-        dependencies = {"Krastorio2-spaced-out"},
-        replacements = {
         }
     },
 })
